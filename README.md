@@ -1,2 +1,3 @@
-# advanced-web-app-nx4g
-Automated issue comment bot repository
+# Advanced Web App Nx4G
+
+Automated issue comment bot repository.
